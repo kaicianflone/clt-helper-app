@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { cn } from "@clt/ui";
 
+import { SiteHeader } from "~/components/SiteHeader";
 import { fontDisplay, fontSans } from "~/styles/fonts";
 import { TRPCReactProvider } from "~/trpc/react";
 
@@ -31,7 +32,10 @@ export default function RootLayout(props: { children: React.ReactNode }) {
           "bg-[color:var(--bg-cream)] text-[color:var(--fg-ink)]",
         )}
       >
-        <TRPCReactProvider>{props.children}</TRPCReactProvider>
+        <TRPCReactProvider>
+          <SiteHeader />
+          {props.children}
+        </TRPCReactProvider>
         <footer className="py-6 text-center text-xs text-[color:var(--fg-ink-muted)]">
           <Link
             href="/privacy"
