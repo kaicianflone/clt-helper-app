@@ -207,6 +207,13 @@ export default async function GreenwayDetailPage({ params }: Props) {
           </a>
           <ShareButton url={pageUrl} title={greenway.name} />
           <a
+            href={`/greenways/${slug}/gpx`}
+            download
+            className="flex min-h-[44px] items-center justify-center rounded-md border border-[color:var(--border-soft)] px-4 py-2.5 text-center text-sm font-medium text-[color:var(--fg-ink-soft)] hover:bg-[color:var(--bg-cream-deep)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--brick)]"
+          >
+            Download GPX
+          </a>
+          <a
             href={`/contribute/greenway/${slug}`}
             className="flex min-h-[44px] items-center justify-center rounded-md border border-[color:var(--border-soft)] px-4 py-2.5 text-center text-sm font-medium text-[color:var(--fg-ink-soft)] hover:bg-[color:var(--bg-cream-deep)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--brick)]"
           >

@@ -9,4 +9,5 @@ export * from "./ev-charging";
 export * from "./landfill";
 export * from "./amenity";
 export * from "./distance";
+export * from "./gpx";
 export * from "./registry";
